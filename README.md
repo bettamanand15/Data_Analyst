@@ -17,14 +17,14 @@ I use this repo to store and share my work - folder-wise, so anyone can open and
 ## 📁 What's Inside
 
 **Currently Available:**
-- **01-python** - Basics & Practice
-- **03-excel** - Dashboards & Reports
+- **Python** - Basics & Practice
+- **Excel** - Dashboards & Reports
 
 **Coming Soon:**
-- **02-sql** - Queries & Case Studies
-- **04-bi-tools** - Power BI Dashboards
-- **05-internships** - Thiranex & Other Internships
-- **06-projects** - End-to-End Projects
+- **sql** - Queries & Case Studies
+- **bi-tools** - Power BI Dashboards
+- **internships** - Thiranex & Other Internships
+- **projects** - End-to-End Projects
 
 I am updating this repository regularly as I learn and complete new work.
 
