@@ -1,0 +1,35 @@
+1) Very easy to learn (because of it's compact and english like code syntax)
+    Ex: Open file in python
+        with open(fileName) as f:
+            for line in f:
+                print(line)
+    " Easier then JAVA (Open file)"
+
+2) Code Development Speed 
+    i) Compact easy to remember code syntax
+    ii) No Compilation (Interpreted language)   # 5 times faster then C++ (Ex: C++ - 5hr, Python - 1hr)
+    iii) Library (or module) for everything (pypi - python package index has more then 100000 packages)
+
+3) Rich set of Libraries (modules)
+    Ex: i) For images there is "pillow"
+        ii) For DB(Data Base) there is "sql alchemy"
+        iii) Scientific Computing you have "sci-fi", "numpy", "mathplotlib", etc.(List just goes On)
+
+    Everything is "Open Source" (Find bug or enhancement - you can send pull request (or) you can fork the repo and "you can make adjustments")
+
+4) Used Heavily In,
+    -> Data Science
+    -> Machine Learning
+    -> Scientific Computing
+
+    Why python is popular in this three areas? 
+
+    -> The Whole ecosystem of jupyter notebook combined with this packages (such as scikit-learn, numpy, sci-fi and pandas), 
+makes it a perfect candidate for this three areas
+
+5) Plenty of job Opportunities (Google and Facebook uses heavily, YouTube, Quora, SurveyMonkey, Dropbox, etc.)
+    -> Not Slow
+    because, using third-party modules and those are developed in compile languages "C (or) Fortran" (Ex: Numpy, by Fortran)
+
+
+Check YouTube Tutorials Python Julia, Pandas and kit, etc.
